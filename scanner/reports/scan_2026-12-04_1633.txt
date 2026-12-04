@@ -1,0 +1,93 @@
+Tender Scan – Friday 04 December 2026, 16:33
+
+Sources checked:
+  NeST: 72 notices read
+  World Bank (Tanzania, civil works): 16 notices read
+  TANROADS website: 7 notices read
+  DDO Tenders (newspapers, private, donors): 289 notices read
+  TanzaniaTenders.com (newspapers, portals, private): 50 notices read
+  CRDB Bank tenders: 0 notices read
+  TPA current tenders: 0 notices read
+  TARURA tenders: 0 notices read
+  Bank of Tanzania tenders: 0 notices read
+  TEITI tenders: 0 notices read
+  TRC tenders: 1 notices read
+  TCRA tenders: 4 notices read
+  Azania Bank tenders: 6 notices read
+  NBC Bank procurement: 0 notices read
+  Ministry of Water tenders: 0 notices read
+  REA tenders: 1 notices read
+  DART tenders: 1 notices read
+  TASAC tenders: 0 notices read
+  TMDA tenders: 0 notices read
+  DUWASA tenders: 1 notices read
+  MWAUWASA tenders: 0 notices read
+  Ministry of Finance tenders: 0 notices read
+  SUA tenders (zabuni): 3 notices read
+  Tanzania Posts announcements: 0 notices read
+  TRA public notices: 0 notices read
+  UDSM announcements: 0 notices read
+  TAWA announcements: 0 notices read
+  Ministry of Health notices: 0 notices read
+  NM-AIST tenders: 0 notices read
+  BidDetail – Tanzania tenders: 1 notices read
+  ZoomTanzania tenders: 0 notices read
+  PPRA public notices: 1 notices read
+  Exim Bank Tanzania tenders: 0 notices read
+  UK Find a Tender – Tanzania: 0 notices read
+  UK Contracts Finder – Tanzania: 0 notices read
+  EU Funding & Tenders – Tanzania: 0 notices read
+  TradeMark Africa procurement: 1 notices read
+  Islamic Development Bank tenders: 0 notices read
+  African Union bids: 0 notices read
+  Enabel (Belgium) procurement: 0 notices read
+  Global Fund business opportunities: 0 notices read
+  SADC procurement: 0 notices read
+  IOM procurement: 0 notices read
+  UNESCO procurement: 0 notices read
+  WFP procurement: 0 notices read
+  GlobalTenders – Tanzania: 5 notices read
+  TenderImpulse – Tanzania: 1 notices read
+  Lake Victoria Basin Commission procurement: 0 notices read
+  East African Development Bank procurement: 0 notices read
+  TDB Group procurement: 0 notices read
+  IUCEA procurement: 0 notices read
+  ESAMI (Arusha) procurement: 0 notices read
+  Shelter Afrique procurement: 0 notices read
+  OPEC Fund procurement: 0 notices read
+  IRC (International Rescue Committee) procurement: 0 notices read
+  Norwegian Refugee Council procurement: 0 notices read
+  Welthungerhilfe tenders: 0 notices read
+  Concern Worldwide tenders: 0 notices read
+
+NEW – PURSUE (2)
+  • closes Fri 11 Dec 14:00  TARURA - Dodoma Regional Office – Rehabilitation of 21.9km gravel road and construction of 5 culverts along Gubali-Haubi-Ntomoko in Kondoa Distr  [Dodoma (from client's office – confirm site)]  (S10/003/2026/2027/W/89; Small Works / Tender)
+      https://nest.go.tz/tenders/published-tenders
+  • closes Fri 11 Dec 14:00  TARURA - Dodoma Regional Office – Rehabilitation of Tandala - Jangalo - Mlongia nad construction of structure at Chandama- - Jangalo roads in Ch  [Dodoma (from client's office – confirm site)]  (S10/003/2026/2027/W/128; Small Works / Tender)
+      https://nest.go.tz/tenders/published-tenders
+
+NEW – CHECK (10)
+  • closes Thu 10 Dec 10:00  See advert – Supply Installation and Upgrading of Control Room at General Post Office  [Not stated – read the notice]  (no number; TanzaniaTenders.com (newspapers / portals / private))
+      https://www.tanzaniatenders.com/tender/supply-installation-and-upgrading-control-room-general-post-office-9254ec4.php
+  • closes Thu 10 Dec 10:00  See advert – Periodic maintenance of Msamala - Mwengemshindo - Mwanamonga road **  [Not stated – read the notice]  (no number; TanzaniaTenders.com (newspapers / portals / private))
+      https://www.tanzaniatenders.com/tender/periodic-maintenance-msamala-mwengemshindo-mwanamonga-road-9254eb4.php
+  • closes Thu 10 Dec 10:00  See advert – Provision of Rehabilitation of Water Infrastructure Services  [Not stated – read the notice]  (no number; TanzaniaTenders.com (newspapers / portals / private))
+      https://www.tanzaniatenders.com/tender/provision-rehabilitation-water-infrastructure-services-9254eae.php
+  • closes Thu 10 Dec 14:00  TARURA - Dodoma Regional Office – Construction structures at Kwamtoro - sanzawa and Zanzawa - Birise roads in Chemba District  [Dodoma (from client's office – confirm site)]  (S10/003/2026/2027/W/127; Small Works / Tender)
+      https://nest.go.tz/tenders/published-tenders
+  • closes Fri 11 Dec 14:00  TARURA - Dodoma Regional Office – Construction of box culvert with double cells across Kongwa-Mlanga road and construction of box culvert with t  [Dodoma (Kongwa)]  (S10/003/2026/2027/W/100; Small Works / Tender)
+      https://nest.go.tz/tenders/published-tenders
+  • closes Fri 11 Dec 14:00  TARURA - Dodoma Regional Office – Periodic Maintenance of Mang'weta -Mseta bondeni 5.1km & Spot Improvement of Mpwapwa - Tubugwe juu 9.65km road  [Dodoma (Mpwapwa)]  (S10/003/2026/2027/W/94; Small Works / Tender)
+      https://nest.go.tz/tenders/published-tenders
+  • closes Fri 11 Dec 14:00  TARURA - Dodoma Regional Office – Periodic maintenance and Spot improvement of Msagali-Ilingo(4km), Berege-Msagali(3km), Kisokwe-Chamuhawi(2km)   [Dodoma (Mpwapwa)]  (S10/003/2026/2027/W/112; Small Works / Tender)
+      https://nest.go.tz/tenders/published-tenders
+  • closes Fri 11 Dec 14:00  TARURA - Dodoma Regional Office – Spot improvement of Farkwa - Gonga - Maziwa 15km, Periodic maintenance of Rofati - Muungano 10km and construct  [Dodoma (from client's office – confirm site)]  (S10/003/2026/2027/W/132; Small Works / Tender)
+      https://nest.go.tz/tenders/published-tenders
+  • closes Fri 11 Dec 14:00  TARURA - Dodoma Regional Office – Rehabilitation of Kalamba - Mwisanga - Ntomoko road at Kondoa District  [Dodoma (from client's office – confirm site)]  (S10/003/2026/2027/W/87; Small Works / Tender)
+      https://nest.go.tz/tenders/published-tenders
+  • closes Fri 11 Dec 14:00  TARURA - Dodoma Regional Office – Periodic Maintenance of Mlali - Ihanda- Suguta 7.5km & Spot Improvement of Mlali - Mbagilwa 12.0Km roads in Ko  [Dodoma (Kongwa)]  (S10/003/2026/2027/W/95; Small Works / Tender)
+      https://nest.go.tz/tenders/published-tenders
+
+Screened out (see the 'Screened Out' sheet): 0
+Empty Pipeline rows left: 40
+WARNING: fewer than 50 empty rows left. Plan a new workbook for the next quarter.
