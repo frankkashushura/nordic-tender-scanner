@@ -5486,3 +5486,117 @@ Screened out (see the 'Screened Out' sheet): 0
 Empty Pipeline rows left: 71
 
 2026-12-03 03:20:47  Report saved: /home/runner/work/nordic-tender-scanner/nordic-tender-scanner/scanner/reports/scan_2026-12-03_0317.txt
+2026-12-04 04:16:31  NeST: 63 notices read; World Bank (Tanzania, civil works): 16 notices read; TANROADS website: 7 notices read; DDO Tenders (newspapers, private, donors): 289 notices read; TanzaniaTenders.com (newspapers, portals, private): 50 notices read; CRDB Bank tenders: 0 notices read; TPA current tenders: 0 notices read; TARURA tenders: 0 notices read; Bank of Tanzania tenders: 0 notices read; TEITI tenders: 0 notices read; TRC tenders: 1 notices read; TCRA tenders: 4 notices read; Azania Bank tenders: 6 notices read; NBC Bank procurement: 0 notices read; Ministry of Water tenders: 0 notices read; REA tenders: 1 notices read; DART tenders: 1 notices read; TASAC tenders: 0 notices read; TMDA tenders: 0 notices read; DUWASA tenders: 1 notices read; MWAUWASA tenders: 0 notices read; Ministry of Finance tenders: 0 notices read; SUA tenders (zabuni): 3 notices read; Tanzania Posts announcements: 0 notices read; TRA public notices: 0 notices read; UDSM announcements: 0 notices read; TAWA announcements: 0 notices read; Ministry of Health notices: 0 notices read; NM-AIST tenders: 0 notices read; BidDetail – Tanzania tenders: 1 notices read; ZoomTanzania tenders: 0 notices read; PPRA public notices: 1 notices read; Exim Bank Tanzania tenders: 0 notices read; UK Find a Tender – Tanzania: 0 notices read; UK Contracts Finder – Tanzania: 0 notices read; EU Funding & Tenders – Tanzania: 0 notices read; TradeMark Africa procurement: 1 notices read; Islamic Development Bank tenders: 0 notices read; African Union bids: 0 notices read; Enabel (Belgium) procurement: 0 notices read; Global Fund business opportunities: 0 notices read; SADC procurement: 0 notices read; IOM procurement: 0 notices read; UNESCO procurement: 0 notices read; WFP procurement: 0 notices read; GlobalTenders – Tanzania: 5 notices read; TenderImpulse – Tanzania: 1 notices read; Lake Victoria Basin Commission procurement: 0 notices read; East African Development Bank procurement: 0 notices read; TDB Group procurement: 0 notices read; IUCEA procurement: 0 notices read; ESAMI (Arusha) procurement: 0 notices read; Shelter Afrique procurement: 0 notices read; OPEC Fund procurement: 0 notices read; IRC (International Rescue Committee) procurement: 0 notices read; Norwegian Refugee Council procurement: 0 notices read; Welthungerhilfe tenders: 0 notices read; Concern Worldwide tenders: 0 notices read → 19 new, 2 deadline change(s)
+
+Tender Scan – Friday 04 December 2026, 04:13
+
+Sources checked:
+  NeST: 63 notices read
+  World Bank (Tanzania, civil works): 16 notices read
+  TANROADS website: 7 notices read
+  DDO Tenders (newspapers, private, donors): 289 notices read
+  TanzaniaTenders.com (newspapers, portals, private): 50 notices read
+  CRDB Bank tenders: 0 notices read
+  TPA current tenders: 0 notices read
+  TARURA tenders: 0 notices read
+  Bank of Tanzania tenders: 0 notices read
+  TEITI tenders: 0 notices read
+  TRC tenders: 1 notices read
+  TCRA tenders: 4 notices read
+  Azania Bank tenders: 6 notices read
+  NBC Bank procurement: 0 notices read
+  Ministry of Water tenders: 0 notices read
+  REA tenders: 1 notices read
+  DART tenders: 1 notices read
+  TASAC tenders: 0 notices read
+  TMDA tenders: 0 notices read
+  DUWASA tenders: 1 notices read
+  MWAUWASA tenders: 0 notices read
+  Ministry of Finance tenders: 0 notices read
+  SUA tenders (zabuni): 3 notices read
+  Tanzania Posts announcements: 0 notices read
+  TRA public notices: 0 notices read
+  UDSM announcements: 0 notices read
+  TAWA announcements: 0 notices read
+  Ministry of Health notices: 0 notices read
+  NM-AIST tenders: 0 notices read
+  BidDetail – Tanzania tenders: 1 notices read
+  ZoomTanzania tenders: 0 notices read
+  PPRA public notices: 1 notices read
+  Exim Bank Tanzania tenders: 0 notices read
+  UK Find a Tender – Tanzania: 0 notices read
+  UK Contracts Finder – Tanzania: 0 notices read
+  EU Funding & Tenders – Tanzania: 0 notices read
+  TradeMark Africa procurement: 1 notices read
+  Islamic Development Bank tenders: 0 notices read
+  African Union bids: 0 notices read
+  Enabel (Belgium) procurement: 0 notices read
+  Global Fund business opportunities: 0 notices read
+  SADC procurement: 0 notices read
+  IOM procurement: 0 notices read
+  UNESCO procurement: 0 notices read
+  WFP procurement: 0 notices read
+  GlobalTenders – Tanzania: 5 notices read
+  TenderImpulse – Tanzania: 1 notices read
+  Lake Victoria Basin Commission procurement: 0 notices read
+  East African Development Bank procurement: 0 notices read
+  TDB Group procurement: 0 notices read
+  IUCEA procurement: 0 notices read
+  ESAMI (Arusha) procurement: 0 notices read
+  Shelter Afrique procurement: 0 notices read
+  OPEC Fund procurement: 0 notices read
+  IRC (International Rescue Committee) procurement: 0 notices read
+  Norwegian Refugee Council procurement: 0 notices read
+  Welthungerhilfe tenders: 0 notices read
+  Concern Worldwide tenders: 0 notices read
+
+NEW – PURSUE (2)
+  • closes Tue 29 Dec 10:00  BORDA Tanzania – Building Works for Material Recovery  [Dar es Salaam]  (389-2026; DDO Tenders (newspaper / private / donor))
+      https://www.ddotenders.co.tz/tender.php?page=home
+  • closes Tue 29 Dec 10:00  BORDA Tanzania – Civil & Building Works  [Dar es Salaam]  (no number; DDO Tenders (newspaper / private / donor))
+      https://www.ddotenders.co.tz/tender.php?page=home
+
+NEW – CHECK (17)
+  • closes Thu 10 Dec 10:00  Mlimba District Council – ROUTINE MAINTENANCE OF HIARI YA MOYO, TULIANI - IPUGASA, MPANGA - UTENGULE, V60 - MIWANGANI - KICHANGANI, MLIM  [Morogoro (from client's office – confirm site)]  (79K4/2026/2027/W/16; Small Works / Tender)
+      https://nest.go.tz/tenders/published-tenders
+  • closes Thu 10 Dec 10:00  Mlimba District Council – ROUTINE MAINTENANCE OF MKONDO MMOJA - NGAJENGWA MPYA, SOKONI - ITONGOA A, BOMA - MZINGA B, MOFU SEC, LILOKA, W  [Morogoro (from client's office – confirm site)]  (79K4/2026/2027/W/18; Small Works / Tender)
+      https://nest.go.tz/tenders/published-tenders
+  • closes Thu 10 Dec 10:00  TARURA - Arusha Regional Office – Routine Maintenance (52km), Periodic Maintenance (1km) and Construction of Drainages Structures along Namanga-  [Arusha (from client's office – confirm site)]  (S10/001/2026/2027/W/29; Small Works / Tender)
+      https://nest.go.tz/tenders/published-tenders
+  • closes Thu 10 Dec 10:00  TARURA - Ruvuma Regional Office – Construction of Liwangula Three Cells Box Culvert (5MX3M) along Mtonya - Liwangula - Mindu Road in Tunduru Dis  [Ruvuma (Songea) (from client's office – confirm site)]  (S10/020/2026/2027/W/67; Small Works / Tender)
+      https://nest.go.tz/tenders/published-tenders
+  • closes Thu 10 Dec 10:00  See advert – Routine maintenance of roads and drainage structures in Mlimba District Council **  [Not stated – read the notice]  (no number; TanzaniaTenders.com (newspapers / portals / private))
+      https://www.tanzaniatenders.com/tender/routine-maintenance-roads-and-drainage-structures-mlimba-district-council-9246f09.php
+  • closes Thu 10 Dec 10:00  See advert – Construction of Spot Improvements on Multiple Roads in Ilala District **  [Dar es Salaam (Ilala)]  (no number; TanzaniaTenders.com (newspapers / portals / private))
+      https://www.tanzaniatenders.com/tender/construction-spot-improvements-multiple-roads-ilala-district-9246eeb.php
+  • closes Thu 10 Dec 14:00  TARURA - Ruvuma Regional Office – Routine maintenance along Ngurumo-Mizani-Luhimba,Mtyangimbole-Godwin Meja,Luhimba-Liweta and Construction of B  [Ruvuma (Songea) (from client's office – confirm site)]  (S10/020/2026/2027/W/66; Small Works / Tender)
+      https://nest.go.tz/tenders/published-tenders
+  • closes Thu 10 Dec 14:00  Rorya District Council – Proposed Construction of One HoD's House at Rorya District Council  [Mara (from client's office – confirm site)]  (77H5/2026/2027/W/02; Small Works / Tender)
+      https://nest.go.tz/tenders/published-tenders
+  • closes Thu 10 Dec 14:00  TARURA - Dar es Salaam Regional Office – Routine maintenance of Paved Roads (RM2) (42.27Km) in Kinondoni District.  [Dar es Salaam (Kinondoni)]  (S10/002/2026/2027/W/19; Small Works / Tender)
+      https://nest.go.tz/tenders/published-tenders
+  • closes Thu 10 Dec 14:00  TARURA - Dar es Salaam Regional Office – Spot Improvement along Kibeberu Magore, Kitunda-Mwanagati-Kwampalange, Kitunda Relini Machimbo, Kitunda-Kinyan  [Dar es Salaam (Ilala)]  (S10/002/2026/2027/W/43; Small Works / Tender)
+      https://nest.go.tz/tenders/published-tenders
+  • closes Thu 10 Dec 14:00  TARURA - Dar es Salaam Regional Office – Upgrading of Kitunda - Mwanagati - Kwampalange Road (0.6km) to Paved Standard in Ilala District.  [Dar es Salaam (Ilala)]  (S10/002/2026/2027/W/50; Small Works / Tender)
+      https://nest.go.tz/tenders/published-tenders
+  • closes Thu 10 Dec 14:00  TARURA - Dar es Salaam Regional Office – Routine Maintenance of Unpaved Roads (RM9) (40Km) (grading proposal) in Kinondoni District.  [Dar es Salaam (Kinondoni)]  (S10/002/2026/2027/W/26; Small Works / Tender)
+      https://nest.go.tz/tenders/published-tenders
+  • closes Thu 10 Dec 14:00  TARURA - Dar es Salaam Regional Office – Routine Maintenance of Paved Roads (RM 1) (23.39Km) in Kinondoni District.  [Dar es Salaam (Kinondoni)]  (S10/002/2026/2027/W/18; Small Works / Tender)
+      https://nest.go.tz/tenders/published-tenders
+  • closes Fri 11 Dec 14:00  Mbeya Urban Water Supply and Sanitation Authority – Construction of 2,000 m³ Water Storage Tank and Rehabilitation of Electromechanical Equipment for the SOWACO W  [Mbeya (from client's office – confirm site)]  (TR176/2026/2027/W/20; Small Works / Tender)
+      https://nest.go.tz/tenders/published-tenders
+  • closes Fri 11 Dec 14:00  Gas Company (tanzania) Limited – Soil erosion control along pipeline wayleave - Gas Pipeline  [Dar es Salaam (Ilala) (from client's office – confirm site)]  (TR24/001/2026/2027/W/01; Small Works / Tender)
+      https://nest.go.tz/tenders/published-tenders
+  • closes Mon 14 Dec 10:00  See advert – Survey, Planning, Construction, Advertisement and Sales of Plots  [Not stated – read the notice]  (no number; TanzaniaTenders.com (newspapers / portals / private))
+      https://www.tanzaniatenders.com/tender/survey-planning-construction-advertisement-and-sales-plots-9246f0c.php
+  • closes Tue 15 Dec 14:00  Mining Commission – PROPOSED CONSTRUCTION OF OFFICE BUILDING AT SONGWE RESIDENT MINES OFFICE  [Songwe]  (X10/2026/2027/W/03; Small Works / Tender)
+      https://nest.go.tz/tenders/published-tenders
+
+DEADLINE CHANGED AT SOURCE
+  • 78J6/2026/2027/W/02: was 04 Dec 10:00, now 08 Dec 10:00
+  • 47BB1/2026/2027/W/03: was 10 Dec 10:00, now 11 Dec 10:00
+
+Screened out (see the 'Screened Out' sheet): 7
+Empty Pipeline rows left: 52
+
+2026-12-04 04:16:31  Report saved: /home/runner/work/nordic-tender-scanner/nordic-tender-scanner/scanner/reports/scan_2026-12-04_0413.txt
