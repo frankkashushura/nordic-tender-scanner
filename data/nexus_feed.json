@@ -1,418 +1,418 @@
 {
-"generated": "2026-12-09T17:46:41+03:00",
+"generated": "2026-12-10T08:20:47+03:00",
 "scanner": {
-"last_scan": "2026-12-09T17:42:00+03:00",
-"summary": "NeST: 81 notices read; World Bank (Tanzania, civil works): 15 notices read; TANROADS website: 7 notices read; DDO Tenders (newspapers, private, donors): 294 notices read; TanzaniaTenders.com (newspapers, portals, private): 50 notices read; CRDB Bank tenders: 0 notices read; TPA current tenders: 0 notices read; TARURA tenders: 0 notices read; Bank of Tanzania tenders: 0 notices re",
+"last_scan": "2026-12-10T08:16:00+03:00",
+"summary": "NeST: 99 notices read; World Bank (Tanzania, civil works): 15 notices read; TANROADS website: 7 notices read; DDO Tenders (newspapers, private, donors): 294 notices read; TanzaniaTenders.com (newspapers, portals, private): 50 notices read; CRDB Bank tenders: 0 notices read; TPA current tenders: 0 notices read; TARURA tenders: 0 notices read; Bank of Tanzania tenders: 0 notices re",
 "sources": [
 {
 "name": "NeST",
-"last_ok": "2026-12-09 17:42",
+"last_ok": "2026-12-10 08:16",
 "error": "",
 "url": "https://nest.go.tz/tenders/published-tenders",
 "group": "tz"
 },
 {
 "name": "World Bank (Tanzania, civil works)",
-"last_ok": "2026-12-09 17:42",
+"last_ok": "2026-12-10 08:16",
 "error": "",
 "url": "https://projects.worldbank.org/en/projects-operations/procurement?countrycode_exact=TZ",
 "group": "intl"
 },
 {
 "name": "TANROADS website",
-"last_ok": "2026-12-09 17:42",
+"last_ok": "2026-12-10 08:16",
 "error": "",
 "url": "https://www.tanroads.go.tz/tenders",
 "group": "tz"
 },
 {
 "name": "CRDB Bank tenders",
-"last_ok": "2026-12-09 17:42",
+"last_ok": "2026-12-10 08:16",
 "error": "",
 "url": "https://crdbbank.co.tz/en/about-us/tender",
 "group": "tz"
 },
 {
 "name": "DDO Tenders (newspapers, private, donors)",
-"last_ok": "2026-12-09 17:42",
+"last_ok": "2026-12-10 08:16",
 "error": "",
 "url": "https://www.ddotenders.co.tz/tender.php?page=home",
 "group": "tz"
 },
 {
 "name": "TPA current tenders",
-"last_ok": "2026-12-09 17:42",
+"last_ok": "2026-12-10 08:16",
 "error": "",
 "url": "https://www.ports.go.tz/index.php/en/procurements/current-tenders-en",
 "group": "tz"
 },
 {
 "name": "TARURA tenders",
-"last_ok": "2026-12-09 17:42",
+"last_ok": "2026-12-10 08:16",
 "error": "",
 "url": "https://tarura.go.tz/trr/matangazo",
 "group": "tz"
 },
 {
 "name": "Bank of Tanzania tenders",
-"last_ok": "2026-12-09 17:42",
+"last_ok": "2026-12-10 08:16",
 "error": "",
 "url": "https://www.bot.go.tz/CallsforTender",
 "group": "tz"
 },
 {
 "name": "TEITI tenders",
-"last_ok": "2026-12-09 17:42",
+"last_ok": "2026-12-10 08:16",
 "error": "",
 "url": "https://www.teiti.go.tz/tenders",
 "group": "tz"
 },
 {
 "name": "TanzaniaTenders.com (newspapers, portals, private)",
-"last_ok": "2026-12-09 17:42",
+"last_ok": "2026-12-10 08:16",
 "error": "",
 "url": "https://www.tanzaniatenders.com/tenders.php",
 "group": "tz"
 },
 {
 "name": "TRC tenders",
-"last_ok": "2026-12-09 17:42",
+"last_ok": "2026-12-10 08:16",
 "error": "",
 "url": "https://www.trc.co.tz/tenders",
 "group": "tz"
 },
 {
 "name": "TCRA tenders",
-"last_ok": "2026-12-09 17:42",
+"last_ok": "2026-12-10 08:16",
 "error": "",
 "url": "https://www.tcra.go.tz/tenders",
 "group": "tz"
 },
 {
 "name": "Azania Bank tenders",
-"last_ok": "2026-12-09 17:42",
+"last_ok": "2026-12-10 08:16",
 "error": "",
 "url": "https://www.azaniabank.co.tz/tenders",
 "group": "tz"
 },
 {
 "name": "NBC Bank procurement",
-"last_ok": "2026-12-09 17:42",
+"last_ok": "2026-12-10 08:16",
 "error": "",
 "url": "https://www.nbc.co.tz/en/procurement/",
 "group": "tz"
 },
 {
 "name": "Ministry of Water tenders",
-"last_ok": "2026-12-09 17:42",
+"last_ok": "2026-12-10 08:16",
 "error": "",
 "url": "https://www.maji.go.tz/tenders",
 "group": "tz"
 },
 {
 "name": "REA tenders",
-"last_ok": "2026-12-09 17:42",
+"last_ok": "2026-12-10 08:16",
 "error": "",
 "url": "https://www.rea.go.tz/category/tenders",
 "group": "tz"
 },
 {
 "name": "DART tenders",
-"last_ok": "2026-12-09 17:42",
+"last_ok": "2026-12-10 08:16",
 "error": "",
 "url": "https://www.dart.go.tz/publications/tenders",
 "group": "tz"
 },
 {
 "name": "TASAC tenders",
-"last_ok": "2026-12-09 17:42",
+"last_ok": "2026-12-10 08:16",
 "error": "",
 "url": "https://www.tasac.go.tz/publications/tender",
 "group": "tz"
 },
 {
 "name": "TMDA tenders",
-"last_ok": "2026-12-09 17:42",
+"last_ok": "2026-12-10 08:16",
 "error": "",
 "url": "https://www.tmda.go.tz/tenders",
 "group": "tz"
 },
 {
 "name": "DUWASA tenders",
-"last_ok": "2026-12-09 17:42",
+"last_ok": "2026-12-10 08:16",
 "error": "",
 "url": "https://www.duwasa.go.tz/tenders",
 "group": "tz"
 },
 {
 "name": "MWAUWASA tenders",
-"last_ok": "2026-12-09 17:42",
+"last_ok": "2026-12-10 08:16",
 "error": "",
 "url": "https://www.mwauwasa.go.tz/tenders",
 "group": "tz"
 },
 {
 "name": "Ministry of Finance tenders",
-"last_ok": "2026-12-09 17:42",
+"last_ok": "2026-12-10 08:16",
 "error": "",
 "url": "https://www.mof.go.tz/pages/tenders",
 "group": "tz"
 },
 {
 "name": "SUA tenders (zabuni)",
-"last_ok": "2026-12-09 17:42",
+"last_ok": "2026-12-10 08:16",
 "error": "",
 "url": "https://www.sua.ac.tz/zabuni",
 "group": "tz"
 },
 {
 "name": "Tanzania Posts announcements",
-"last_ok": "2026-12-09 17:42",
+"last_ok": "2026-12-10 08:16",
 "error": "",
 "url": "https://www.posta.co.tz/sw/announcement/all-announcement/",
 "group": "tz"
 },
 {
 "name": "TRA public notices",
-"last_ok": "2026-12-09 17:42",
+"last_ok": "2026-12-10 08:16",
 "error": "",
 "url": "https://www.tra.go.tz/public-notice/all",
 "group": "tz"
 },
 {
 "name": "UDSM announcements",
-"last_ok": "2026-12-09 17:42",
+"last_ok": "2026-12-10 08:16",
 "error": "",
 "url": "https://www.udsm.ac.tz",
 "group": "tz"
 },
 {
 "name": "TAWA announcements",
-"last_ok": "2026-12-09 17:42",
+"last_ok": "2026-12-10 08:16",
 "error": "",
 "url": "https://www.tawa.go.tz/announcements",
 "group": "tz"
 },
 {
 "name": "Ministry of Health notices",
-"last_ok": "2026-12-09 17:42",
+"last_ok": "2026-12-10 08:16",
 "error": "",
 "url": "https://www.moh.go.tz",
 "group": "tz"
 },
 {
 "name": "NM-AIST tenders",
-"last_ok": "2026-12-09 17:42",
+"last_ok": "2026-12-10 08:16",
 "error": "",
 "url": "https://www.nm-aist.ac.tz/tenders/all",
 "group": "tz"
 },
 {
 "name": "BidDetail – Tanzania tenders",
-"last_ok": "2026-12-09 17:42",
+"last_ok": "2026-12-10 08:16",
 "error": "",
 "url": "https://www.biddetail.com/tanzania-tenders",
 "group": "tz"
 },
 {
 "name": "ZoomTanzania tenders",
-"last_ok": "2026-12-09 17:42",
+"last_ok": "2026-12-10 08:16",
 "error": "",
 "url": "https://www.zoomtanzania.net/tenders",
 "group": "tz"
 },
 {
 "name": "PPRA public notices",
-"last_ok": "2026-12-09 17:42",
+"last_ok": "2026-12-10 08:16",
 "error": "",
 "url": "https://www.ppra.go.tz/publications/public-notices",
 "group": "tz"
 },
 {
 "name": "Exim Bank Tanzania tenders",
-"last_ok": "2026-12-09 17:42",
+"last_ok": "2026-12-10 08:16",
 "error": "",
 "url": "https://www.eximbank.co.tz/tenders",
 "group": "tz"
 },
 {
 "name": "UK Find a Tender – Tanzania",
-"last_ok": "2026-12-09 17:42",
+"last_ok": "2026-12-10 08:16",
 "error": "",
 "url": "https://www.find-tender.service.gov.uk/Search/Results?keywords=Tanzania",
 "group": "intl"
 },
 {
 "name": "UK Contracts Finder – Tanzania",
-"last_ok": "2026-12-09 17:42",
+"last_ok": "2026-12-10 08:16",
 "error": "",
 "url": "https://www.contractsfinder.service.gov.uk/Search/Results?keywords=Tanzania",
 "group": "intl"
 },
 {
 "name": "EU Funding & Tenders – Tanzania",
-"last_ok": "2026-12-09 17:42",
+"last_ok": "2026-12-10 08:16",
 "error": "",
 "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/calls-for-tenders?keywords=Tanzania",
 "group": "intl"
 },
 {
 "name": "TradeMark Africa procurement",
-"last_ok": "2026-12-09 17:42",
+"last_ok": "2026-12-10 08:16",
 "error": "",
 "url": "https://www.trademarkafrica.com/procurement/",
 "group": "intl"
 },
 {
 "name": "Islamic Development Bank tenders",
-"last_ok": "2026-12-09 17:42",
+"last_ok": "2026-12-10 08:16",
 "error": "",
 "url": "https://www.isdb.org/project-procurement/tenders",
 "group": "intl"
 },
 {
 "name": "African Union bids",
-"last_ok": "2026-12-09 17:42",
+"last_ok": "2026-12-10 08:16",
 "error": "",
 "url": "https://au.int/en/bids",
 "group": "intl"
 },
 {
 "name": "Enabel (Belgium) procurement",
-"last_ok": "2026-12-09 17:42",
+"last_ok": "2026-12-10 08:16",
 "error": "",
 "url": "https://www.enabel.be/public-procurement/",
 "group": "intl"
 },
 {
 "name": "Global Fund business opportunities",
-"last_ok": "2026-12-09 17:42",
+"last_ok": "2026-12-10 08:16",
 "error": "",
 "url": "https://www.theglobalfund.org/en/business-opportunities/",
 "group": "intl"
 },
 {
 "name": "SADC procurement",
-"last_ok": "2026-12-09 17:42",
+"last_ok": "2026-12-10 08:16",
 "error": "",
 "url": "https://www.sadc.int/procurement",
 "group": "intl"
 },
 {
 "name": "IOM procurement",
-"last_ok": "2026-12-09 17:42",
+"last_ok": "2026-12-10 08:16",
 "error": "",
 "url": "https://www.iom.int/procurement-opportunities",
 "group": "intl"
 },
 {
 "name": "UNESCO procurement",
-"last_ok": "2026-12-09 17:42",
+"last_ok": "2026-12-10 08:16",
 "error": "",
 "url": "https://www.unesco.org/en/procurement",
 "group": "intl"
 },
 {
 "name": "WFP procurement",
-"last_ok": "2026-12-09 17:42",
+"last_ok": "2026-12-10 08:16",
 "error": "",
 "url": "https://www.wfp.org/procurement",
 "group": "intl"
 },
 {
 "name": "GlobalTenders – Tanzania",
-"last_ok": "2026-12-09 17:42",
+"last_ok": "2026-12-10 08:16",
 "error": "",
 "url": "https://www.globaltenders.com/tanzania-tenders.php",
 "group": "intl"
 },
 {
 "name": "TenderImpulse – Tanzania",
-"last_ok": "2026-12-09 17:42",
+"last_ok": "2026-12-10 08:16",
 "error": "",
 "url": "https://www.tenderimpulse.com/tanzania-tenders",
 "group": "intl"
 },
 {
 "name": "Lake Victoria Basin Commission procurement",
-"last_ok": "2026-12-09 17:42",
+"last_ok": "2026-12-10 08:16",
 "error": "",
 "url": "https://www.lvbcom.org/procurement",
 "group": "intl"
 },
 {
 "name": "East African Development Bank procurement",
-"last_ok": "2026-12-09 17:42",
+"last_ok": "2026-12-10 08:16",
 "error": "",
 "url": "https://eadb.org/procurement/",
 "group": "intl"
 },
 {
 "name": "TDB Group procurement",
-"last_ok": "2026-12-09 17:42",
+"last_ok": "2026-12-10 08:16",
 "error": "",
 "url": "https://www.tdbgroup.org/procurement/",
 "group": "intl"
 },
 {
 "name": "IUCEA procurement",
-"last_ok": "2026-12-09 17:42",
+"last_ok": "2026-12-10 08:16",
 "error": "",
 "url": "https://www.iucea.org/procurement/",
 "group": "intl"
 },
 {
 "name": "ESAMI (Arusha) procurement",
-"last_ok": "2026-12-09 17:42",
+"last_ok": "2026-12-10 08:16",
 "error": "",
 "url": "https://esami-africa.org/procurement",
 "group": "intl"
 },
 {
 "name": "Shelter Afrique procurement",
-"last_ok": "2026-12-09 17:42",
+"last_ok": "2026-12-10 08:16",
 "error": "",
 "url": "https://www.shelterafrique.org/procurement/",
 "group": "intl"
 },
 {
 "name": "OPEC Fund procurement",
-"last_ok": "2026-12-09 17:42",
+"last_ok": "2026-12-10 08:16",
 "error": "",
 "url": "https://opecfund.org/procurement",
 "group": "intl"
 },
 {
 "name": "IRC (International Rescue Committee) procurement",
-"last_ok": "2026-12-09 17:42",
+"last_ok": "2026-12-10 08:16",
 "error": "",
 "url": "https://www.rescue.org/procurement",
 "group": "intl"
 },
 {
 "name": "Norwegian Refugee Council procurement",
-"last_ok": "2026-12-09 17:42",
+"last_ok": "2026-12-10 08:16",
 "error": "",
 "url": "https://www.nrc.no/procurement/",
 "group": "intl"
 },
 {
 "name": "Welthungerhilfe tenders",
-"last_ok": "2026-12-09 17:42",
+"last_ok": "2026-12-10 08:16",
 "error": "",
 "url": "https://www.welthungerhilfe.org/tenders",
 "group": "intl"
 },
 {
 "name": "Concern Worldwide tenders",
-"last_ok": "2026-12-09 17:42",
+"last_ok": "2026-12-10 08:16",
 "error": "",
 "url": "https://www.concern.net/tenders",
 "group": "intl"
 }
 ]
 },
-"workbook_rows": 493,
+"workbook_rows": 500,
 "tenders": [
 {
 "id": "7205-2026-2027-W-09",
@@ -16971,6 +16971,243 @@
 "next": "Read the notice and decide with the QS Director whether to pursue",
 "found_by": "Auto-scan",
 "source_id": "WEB:biddetail_tanzania_tenders:0a0202fe9f1b4f29",
+"synced_by": "NEXUS auto-sync"
+}
+},
+{
+"id": "TZT:153699062",
+"title": "Ssupply of Civil, Elecrical and Electromechanical Works Materials (Framework) for Construction of Zuzu Solar Pv Power Plant Project -65Mwp (Phase I) at Zuzu Dodoma",
+"deadline": "2026-12-17T10:00:00+03:00",
+"body": {
+"no": "(not shown)",
+"date_found": "2026-12-10T00:00:00+03:00",
+"source": "press",
+"url": "https://www.tanzaniatenders.com/tender/ssupply-civil-elecrical-and-electromechanical-works-materials-framework-construction-zuzu-solar-p-92942f6.php",
+"client": "See advert",
+"client_type": "government",
+"title": "Ssupply of Civil, Elecrical and Electromechanical Works Materials (Framework) for Construction of Zuzu Solar Pv Power Plant Project -65Mwp (Phase I) at Zuzu Dodoma",
+"scope": "From press notice (1 lot) – read the tender document",
+"location": "Dodoma",
+"category": "building",
+"crb": "See tender document",
+"funding": "unknown",
+"site_visit": "See tender document",
+"clar": "See tender document",
+"deadline": "2026-12-17T10:00:00+03:00",
+"bid_security": "See tender document",
+"docs": "N",
+"status": "Watching",
+"owner": "Frank",
+"notice": "TanzaniaTenders.com (newspapers / portals / private)",
+"screen": "Pursue",
+"reason": "Auto (TanzaniaTenders.com): Building works within reach of Dar · deadline read from the web page – confirm",
+"next": "Get the tender document, confirm value, CRB class, site visit and bid security; brief the MD",
+"found_by": "Auto-scan",
+"source_id": "TZT:153699062",
+"synced_by": "NEXUS auto-sync"
+}
+},
+{
+"id": "S10-025-2026-2027-W-60",
+"title": "Periodic Maintenance (4.0km), Construction of Two (2) lines of Box Culvert works and rise embankment 200m along Nzega -Idala - Undomo road, Installation of 12 street lightsalong Nzega -Igilali-Idudumo road ,Periodic Maintenance (5.1km), Construction of Eigth (8) lines of Box Culvert works along Miguwa - Kitengwe - Isalalo road and Periodic Maintenance (4.12km), Construction of Three (3) lines of Box Culvert works Iduguta - Mwagedeli - Bani road at Nzega town roads in Nzega Town Council.",
+"deadline": "2026-12-17T14:00:00+03:00",
+"body": {
+"no": "S10/025/2026/2027/W/60",
+"date_found": "2026-12-10T00:00:00+03:00",
+"source": "NeST",
+"url": "https://nest.go.tz/tenders/published-tenders",
+"client": "TARURA - Tabora Regional Office",
+"client_type": "government",
+"title": "Periodic Maintenance (4.0km), Construction of Two (2) lines of Box Culvert works and rise embankment 200m along Nzega -Idala - Undomo road, Installation of 12 street lightsalong Nzega -Igilali-Idudumo road ,Periodic Maintenance (5.1km), Construction of Eigth (8) lines of Box Culvert works along Miguwa - Kitengwe - Isalalo road and Periodic Maintenance (4.12km), Construction of Three (3) lines of Box Culvert works Iduguta - Mwagedeli - Bani road at Nzega town roads in Nzega Town Council.",
+"scope": "From NeST notice (1 lot) – read the tender document",
+"location": "Tabora (Sikonge) (from client's office – confirm site)",
+"category": "civil",
+"crb": "NeST login needed",
+"funding": "unknown",
+"site_visit": "NeST login needed",
+"clar": "NeST login needed",
+"deadline": "2026-12-17T14:00:00+03:00",
+"bid_security": "NeST login needed",
+"docs": "N",
+"status": "Watching",
+"owner": "Frank",
+"advertised": "2026-12-10T00:00:00+03:00",
+"notice": "Small Works / Tender",
+"screen": "Check",
+"reason": "Auto (Small Works / Tender): Construction tender kept for review (would have been dropped: Remote civil works)",
+"next": "Read the notice and decide with the QS Director whether to pursue",
+"found_by": "Auto-scan",
+"source_id": "2a54df9a-2d9f-4d45-ba1f-ed0008518013",
+"synced_by": "NEXUS auto-sync"
+}
+},
+{
+"id": "S10-025-2026-2027-W-13",
+"title": "Spot Improvement 0.3km, Periodic Maintenance 0.5km, Construction of side drains 500m along Kamna road, Routine Maintenance 0.4km, Periodic Maintenance 0.2km and Construction of side drains 200m along Mzelellah road, Routine Maintenance 0.3km, Spot Improvement 0.2km, Construction of side drain 500m along Wega-Bisalo, Spot Improvement 0.35km, Construction of side drains 540m along Kongo road, Routine Maintenance 0.6km, Spot Improvement 0.3km, Periodic Maintenance 0.3km, Construction of side drains 300m along Mngagaja(Mtama) road, Routine Maintenance 0.8km, Periodic Maintenance 0.8km, Construction of side drains 200m and access slab 02 along Mkasiwa (Kaombwe) road, Spot Improvement 2km along Kipalapala-Tumbi road, Routine Maintenance 10km, Spot Improvement 0.5km along Ndevelwa road, Routine maintenance 1.25km along Kisarika-Mwinyi, Routine Maintenance 0.20km along Nyamwezi road, routine maintenance 0.10km along Posta roads in Tabora District",
+"deadline": "2026-12-17T14:00:00+03:00",
+"body": {
+"no": "S10/025/2026/2027/W/13",
+"date_found": "2026-12-10T00:00:00+03:00",
+"source": "NeST",
+"url": "https://nest.go.tz/tenders/published-tenders",
+"client": "TARURA - Tabora Regional Office",
+"client_type": "government",
+"title": "Spot Improvement 0.3km, Periodic Maintenance 0.5km, Construction of side drains 500m along Kamna road, Routine Maintenance 0.4km, Periodic Maintenance 0.2km and Construction of side drains 200m along Mzelellah road, Routine Maintenance 0.3km, Spot Improvement 0.2km, Construction of side drain 500m along Wega-Bisalo, Spot Improvement 0.35km, Construction of side drains 540m along Kongo road, Routine Maintenance 0.6km, Spot Improvement 0.3km, Periodic Maintenance 0.3km, Construction of side drains 300m along Mngagaja(Mtama) road, Routine Maintenance 0.8km, Periodic Maintenance 0.8km, Construction of side drains 200m and access slab 02 along Mkasiwa (Kaombwe) road, Spot Improvement 2km along Kipalapala-Tumbi road, Routine Maintenance 10km, Spot Improvement 0.5km along Ndevelwa road, Routine maintenance 1.25km along Kisarika-Mwinyi, Routine Maintenance 0.20km along Nyamwezi road, routine maintenance 0.10km along Posta roads in Tabora District",
+"scope": "From NeST notice (1 lot) – read the tender document",
+"location": "Tabora",
+"category": "civil",
+"crb": "NeST login needed",
+"funding": "unknown",
+"site_visit": "NeST login needed",
+"clar": "NeST login needed",
+"deadline": "2026-12-17T14:00:00+03:00",
+"bid_security": "NeST login needed",
+"docs": "N",
+"status": "Watching",
+"owner": "Frank",
+"advertised": "2026-12-10T00:00:00+03:00",
+"notice": "Small Works / Tender",
+"screen": "Check",
+"reason": "Auto (Small Works / Tender): Construction tender kept for review (would have been dropped: Remote civil works)",
+"next": "Read the notice and decide with the QS Director whether to pursue",
+"found_by": "Auto-scan",
+"source_id": "b78af7e1-c49e-4b9c-981c-1c157ce9ae24",
+"synced_by": "NEXUS auto-sync"
+}
+},
+{
+"id": "S10-025-2026-2027-W-80",
+"title": "Periodic maintenance(2.53 Km) ,Construction Pipe culvert three (3) lines along Itanana-Kayombo-Ikindwa-Malolo road , Periodic maintenance (5.1Km) and Construction Pipe culvert twoo (2) lines along Itobo-Bulunde road ,Periodic Maintenance (9km) and Construction Pipe Culverts three (3) lines along Mambali-Ksanga-Semembela in Nzega District.",
+"deadline": "2026-12-17T14:00:00+03:00",
+"body": {
+"no": "S10/025/2026/2027/W/80",
+"date_found": "2026-12-10T00:00:00+03:00",
+"source": "NeST",
+"url": "https://nest.go.tz/tenders/published-tenders",
+"client": "TARURA - Tabora Regional Office",
+"client_type": "government",
+"title": "Periodic maintenance(2.53 Km) ,Construction Pipe culvert three (3) lines along Itanana-Kayombo-Ikindwa-Malolo road , Periodic maintenance (5.1Km) and Construction Pipe culvert twoo (2) lines along Itobo-Bulunde road ,Periodic Maintenance (9km) and Construction Pipe Culverts three (3) lines along Mambali-Ksanga-Semembela in Nzega District.",
+"scope": "From NeST notice (1 lot) – read the tender document",
+"location": "Tabora (Sikonge) (from client's office – confirm site)",
+"category": "civil",
+"crb": "NeST login needed",
+"funding": "unknown",
+"site_visit": "NeST login needed",
+"clar": "NeST login needed",
+"deadline": "2026-12-17T14:00:00+03:00",
+"bid_security": "NeST login needed",
+"docs": "N",
+"status": "Watching",
+"owner": "Frank",
+"advertised": "2026-12-10T00:00:00+03:00",
+"notice": "Small Works / Tender",
+"screen": "Check",
+"reason": "Auto (Small Works / Tender): Construction tender kept for review (would have been dropped: Remote civil works)",
+"next": "Read the notice and decide with the QS Director whether to pursue",
+"found_by": "Auto-scan",
+"source_id": "aa9ed4d6-4d71-442b-a6eb-54c66ba82be0",
+"synced_by": "NEXUS auto-sync"
+}
+},
+{
+"id": "TR187-2026-2027-W-17",
+"title": "Procurement of works for Design and Build for the Proposed Construction of the NHIF Ruvuma Regional Office Building",
+"deadline": "2026-12-17T14:00:00+03:00",
+"body": {
+"no": "TR187/2026/2027/W/17",
+"date_found": "2026-12-10T00:00:00+03:00",
+"source": "NeST",
+"url": "https://nest.go.tz/tenders/published-tenders",
+"client": "National Health Insurance Fund",
+"client_type": "government",
+"title": "Procurement of works for Design and Build for the Proposed Construction of the NHIF Ruvuma Regional Office Building",
+"scope": "From NeST notice (1 lot) – read the tender document",
+"location": "Ruvuma",
+"category": "building",
+"crb": "NeST login needed",
+"funding": "unknown",
+"site_visit": "NeST login needed",
+"clar": "NeST login needed",
+"deadline": "2026-12-17T14:00:00+03:00",
+"bid_security": "NeST login needed",
+"docs": "N",
+"status": "Watching",
+"owner": "Frank",
+"advertised": "2026-12-10T00:00:00+03:00",
+"notice": "Design and Build / Tender",
+"screen": "Check",
+"reason": "Auto (Design and Build / Tender): Building works but remote from Dar",
+"next": "Read the notice and decide with the QS Director whether to pursue",
+"found_by": "Auto-scan",
+"source_id": "96bc5679-3a0b-4652-b5b0-524f1d63062a",
+"synced_by": "NEXUS auto-sync"
+}
+},
+{
+"id": "S10-025-2026-2027-W-73",
+"title": "Routine maintenance(5KM) and Periodic maintenance(3.5KM) along Isanzu-Upambo-Kipilimuka road, Routine maintenance(7KM) and Periodic maintenance(3.73KM) along Mambali-Kasanga-Semembela road ,Periodic maintenance(2KM) construction of pipe culverts works 3lines along Kalangale-Karitu-Bukene road in Nzega District",
+"deadline": "2026-12-17T14:00:00+03:00",
+"body": {
+"no": "S10/025/2026/2027/W/73",
+"date_found": "2026-12-10T00:00:00+03:00",
+"source": "NeST",
+"url": "https://nest.go.tz/tenders/published-tenders",
+"client": "TARURA - Tabora Regional Office",
+"client_type": "government",
+"title": "Routine maintenance(5KM) and Periodic maintenance(3.5KM) along Isanzu-Upambo-Kipilimuka road, Routine maintenance(7KM) and Periodic maintenance(3.73KM) along Mambali-Kasanga-Semembela road ,Periodic maintenance(2KM) construction of pipe culverts works 3lines along Kalangale-Karitu-Bukene road in Nzega District",
+"scope": "From NeST notice (1 lot) – read the tender document",
+"location": "Tabora (Sikonge) (from client's office – confirm site)",
+"category": "civil",
+"crb": "NeST login needed",
+"funding": "unknown",
+"site_visit": "NeST login needed",
+"clar": "NeST login needed",
+"deadline": "2026-12-17T14:00:00+03:00",
+"bid_security": "NeST login needed",
+"docs": "N",
+"status": "Watching",
+"owner": "Frank",
+"advertised": "2026-12-10T00:00:00+03:00",
+"notice": "Small Works / Tender",
+"screen": "Check",
+"reason": "Auto (Small Works / Tender): Construction tender kept for review (would have been dropped: Remote civil works)",
+"next": "Read the notice and decide with the QS Director whether to pursue",
+"found_by": "Auto-scan",
+"source_id": "f61f9c84-c965-4d56-9250-3f9d1c3d44c3",
+"synced_by": "NEXUS auto-sync"
+}
+},
+{
+"id": "S10-010-2026-2027-W-96",
+"title": "Upgrading of Kiwalala -Mihanga (Kiwalala Hospital ) - to paved Standard in Lindi DC",
+"deadline": "2026-12-17T14:00:00+03:00",
+"body": {
+"no": "S10/010/2026/2027/W/96",
+"date_found": "2026-12-10T00:00:00+03:00",
+"source": "NeST",
+"url": "https://nest.go.tz/tenders/published-tenders",
+"client": "TARURA - Lindi Regional Office",
+"client_type": "government",
+"title": "Upgrading of Kiwalala -Mihanga (Kiwalala Hospital ) - to paved Standard in Lindi DC",
+"scope": "From NeST notice (1 lot) – read the tender document",
+"location": "Lindi",
+"category": "building",
+"crb": "NeST login needed",
+"funding": "unknown",
+"site_visit": "NeST login needed",
+"clar": "NeST login needed",
+"deadline": "2026-12-17T14:00:00+03:00",
+"bid_security": "NeST login needed",
+"docs": "N",
+"status": "Watching",
+"owner": "Frank",
+"advertised": "2026-12-10T00:00:00+03:00",
+"notice": "Small Works / Tender",
+"screen": "Check",
+"reason": "Auto (Small Works / Tender): Lindi/Mtwara – Nordic has worked there (Likong'o)",
+"next": "Read the notice and decide with the QS Director whether to pursue",
+"found_by": "Auto-scan",
+"source_id": "86301500-e19b-47e3-b29c-7c7174c1a531",
 "synced_by": "NEXUS auto-sync"
 }
 }
