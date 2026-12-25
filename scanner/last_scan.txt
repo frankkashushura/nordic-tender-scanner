@@ -1,58 +1,58 @@
-2026-12-25 18:41  NeST: 63 notices read; World Bank (Tanzania, civil works): 15 notices read; TANROADS website: 6 notices read; DDO Tenders (newspapers, private, donors): 306 notices read; TanzaniaTenders.com (newspapers, portals, private): 50 notices read; CRDB Bank tenders: 0 notices read; TPA current tenders: 0 notices read; TARURA tenders: 0 notices read; Bank of Tanzania tenders: 0 notices read; TEITI tenders: 0 notices read; TRC tenders: 1 notices read; TCRA tenders: 4 notices read; Azania Bank tenders: 0 notices read; NBC Bank procurement: 0 notices read; Ministry of Water tenders: 0 notices read; REA tenders: 1 notices read; DART tenders: 1 notices read; TASAC tenders: 0 notices read; TMDA tenders: 0 notices read; DUWASA tenders: 1 notices read; MWAUWASA tenders: 0 notices read; Ministry of Finance tenders: 0 notices read; SUA tenders (zabuni): 3 notices read; Tanzania Posts announcements: FAILED (could not reach www.posta.co.tz (HTTP Error 500: Internal Server Error) | reader: could not reach r.jina.ai (HTTP Error 401: Unauthorized)); TRA public notices: 0 notices read; UDSM announcements: FAILED (could not reach www.udsm.ac.tz (HTTP Error 500: 500 Service unavailable (with message)) | reader: could not reach r.jina.ai (HTTP Error 401: Unauthorized)); TAWA announcements: FAILED (no readable text on the page – it may load its list with JavaScript)  – failing repeatedly, check the source; Ministry of Health notices: 0 notices read; NM-AIST tenders: 0 notices read; BidDetail – Tanzania tenders: 3 notices read; ZoomTanzania tenders: 0 notices read; PPRA public notices: 1 notices read; Exim Bank Tanzania tenders: 0 notices read; UK Find a Tender – Tanzania: 0 notices read; UK Contracts Finder – Tanzania: 0 notices read; TradeMark Africa procurement: 1 notices read; Islamic Development Bank tenders: 0 notices read; African Union bids: 0 notices read; Enabel (Belgium) procurement: 0 notices read; Global Fund business opportunities: 0 notices read; SADC procurement: FAILED (could not reach www.sadc.int (HTTP Error 404: Not Found) | reader: could not reach r.jina.ai (HTTP Error 401: Unauthorized)); IOM procurement: FAILED (could not reach www.iom.int (HTTP Error 403: Forbidden) | reader: could not reach r.jina.ai (HTTP Error 401: Unauthorized)); UNESCO procurement: FAILED (could not reach www.unesco.org (Remote end closed connection without response) | reader: could not reach r.jina.ai (HTTP Error 401: Unauthorized)); WFP procurement: 0 notices read; GlobalTenders – Tanzania: 5 notices read; TenderImpulse – Tanzania: 1 notices read; Lake Victoria Basin Commission procurement: FAILED (could not reach www.lvbcom.org (<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>) | reader: could not reach r.jina.ai (HTTP Error 401: Unauthorized)); East African Development Bank procurement: 0 notices read; TDB Group procurement: FAILED (could not reach www.tdbgroup.org (HTTP Error 404: Not Found) | reader: could not reach r.jina.ai (HTTP Error 401: Unauthorized)); IUCEA procurement: 0 notices read; ESAMI (Arusha) procurement: 0 notices read; Shelter Afrique procurement: 0 notices read; OPEC Fund procurement: FAILED (could not reach opecfund.org (HTTP Error 503: backend read error) | reader: could not reach r.jina.ai (HTTP Error 401: Unauthorized)); IRC (International Rescue Committee) procurement: 0 notices read; Norwegian Refugee Council procurement: 0 notices read; Welthungerhilfe tenders: 0 notices read; Concern Worldwide tenders: FAILED (could not reach www.concern.net (HTTP Error 404: Not Found) | reader: could not reach r.jina.ai (HTTP Error 401: Unauthorized)) → no new tenders
+2026-12-25 23:53  NeST: 63 notices read; World Bank (Tanzania, civil works): 15 notices read; TANROADS website: 6 notices read; DDO Tenders (newspapers, private, donors): 306 notices read; TanzaniaTenders.com (newspapers, portals, private): 50 notices read; CRDB Bank tenders: 0 notices read; TPA current tenders: 0 notices read; TARURA tenders: 0 notices read; Bank of Tanzania tenders: 0 notices read; TEITI tenders: 0 notices read; TRC tenders: 1 notices read; TCRA tenders: 4 notices read; Azania Bank tenders: 6 notices read; NBC Bank procurement: 0 notices read; Ministry of Water tenders: 0 notices read; REA tenders: 1 notices read; DART tenders: 1 notices read; TASAC tenders: 0 notices read; TMDA tenders: 0 notices read; DUWASA tenders: 1 notices read; MWAUWASA tenders: 0 notices read; Ministry of Finance tenders: 0 notices read; SUA tenders (zabuni): 3 notices read; Tanzania Posts announcements: 0 notices read; TRA public notices: 0 notices read; Ministry of Health notices: 0 notices read; NM-AIST tenders: 0 notices read; BidDetail – Tanzania tenders: 3 notices read; ZoomTanzania tenders: 0 notices read; PPRA public notices: 1 notices read; Exim Bank Tanzania tenders: 0 notices read; UK Find a Tender – Tanzania: 0 notices read; UK Contracts Finder – Tanzania: 0 notices read; TradeMark Africa procurement: 1 notices read; Islamic Development Bank tenders: 0 notices read; African Union bids: 0 notices read; Enabel (Belgium) procurement: 0 notices read; Global Fund business opportunities: 0 notices read; SADC procurement: 0 notices read; IOM procurement: 0 notices read; UNESCO procurement: 0 notices read; WFP procurement: 0 notices read; GlobalTenders – Tanzania: 5 notices read; TenderImpulse – Tanzania: 1 notices read; Lake Victoria Basin Commission procurement: 0 notices read; East African Development Bank procurement: 0 notices read; TDB Group procurement: 0 notices read; IUCEA procurement: 0 notices read; ESAMI (Arusha) procurement: 0 notices read; Shelter Afrique procurement: 0 notices read; OPEC Fund procurement: 0 notices read; IRC (International Rescue Committee) procurement: 0 notices read; Norwegian Refugee Council procurement: 0 notices read; Welthungerhilfe tenders: 0 notices read; Concern Worldwide tenders: 0 notices read → no new tenders
 
 Per source:
-  NeST: last OK 2026-12-25 18:41
-  World Bank (Tanzania, civil works): last OK 2026-12-25 18:41
-  TANROADS website: last OK 2026-12-25 18:41
-  CRDB Bank tenders: last OK 2026-12-25 18:41
-  DDO Tenders (newspapers, private, donors): last OK 2026-12-25 18:41
-  TPA current tenders: last OK 2026-12-25 18:41
-  TARURA tenders: last OK 2026-12-25 18:41
-  Bank of Tanzania tenders: last OK 2026-12-25 18:41
-  TEITI tenders: last OK 2026-12-25 18:41
-  TanzaniaTenders.com (newspapers, portals, private): last OK 2026-12-25 18:41
-  TRC tenders: last OK 2026-12-25 18:41
-  TCRA tenders: last OK 2026-12-25 18:41
-  Azania Bank tenders: last OK 2026-12-25 18:41
-  NBC Bank procurement: last OK 2026-12-25 18:41
-  Ministry of Water tenders: last OK 2026-12-25 18:41
-  REA tenders: last OK 2026-12-25 18:41
-  DART tenders: last OK 2026-12-25 18:41
-  TASAC tenders: last OK 2026-12-25 18:41
-  TMDA tenders: last OK 2026-12-25 18:41
-  DUWASA tenders: last OK 2026-12-25 18:41
-  MWAUWASA tenders: last OK 2026-12-25 18:41
-  Ministry of Finance tenders: last OK 2026-12-25 18:41
-  SUA tenders (zabuni): last OK 2026-12-25 18:41
-  Tanzania Posts announcements: last OK 2026-12-25 11:08; last error 2026-12-25 18:41 could not reach www.posta.co.tz (HTTP Error 500: Internal Server Error) | reader: could not reach r.jina.ai (HTTP Error 401: Unauthorized)
-  TRA public notices: last OK 2026-12-25 18:41
-  Ministry of Health notices: last OK 2026-12-25 18:41
-  NM-AIST tenders: last OK 2026-12-25 18:41
-  BidDetail – Tanzania tenders: last OK 2026-12-25 18:41
-  ZoomTanzania tenders: last OK 2026-12-25 18:41
-  PPRA public notices: last OK 2026-12-25 18:41
-  Exim Bank Tanzania tenders: last OK 2026-12-25 18:41
-  UK Find a Tender – Tanzania: last OK 2026-12-25 18:41
-  UK Contracts Finder – Tanzania: last OK 2026-12-25 18:41
-  TradeMark Africa procurement: last OK 2026-12-25 18:41
-  Islamic Development Bank tenders: last OK 2026-12-25 18:41
-  African Union bids: last OK 2026-12-25 18:41
-  Enabel (Belgium) procurement: last OK 2026-12-25 18:41
-  Global Fund business opportunities: last OK 2026-12-25 18:41
-  SADC procurement: last OK 2026-12-25 11:08; last error 2026-12-25 18:41 could not reach www.sadc.int (HTTP Error 404: Not Found) | reader: could not reach r.jina.ai (HTTP Error 401: Unauthorized)
-  IOM procurement: last OK 2026-12-25 11:08; last error 2026-12-25 18:41 could not reach www.iom.int (HTTP Error 403: Forbidden) | reader: could not reach r.jina.ai (HTTP Error 401: Unauthorized)
-  UNESCO procurement: last OK 2026-12-25 11:08; last error 2026-12-25 18:41 could not reach www.unesco.org (Remote end closed connection without response) | reader: could not reach r.jina.ai (HTTP Error 401: Unauthorized)
-  WFP procurement: last OK 2026-12-25 18:41
-  GlobalTenders – Tanzania: last OK 2026-12-25 18:41
-  TenderImpulse – Tanzania: last OK 2026-12-25 18:41
-  Lake Victoria Basin Commission procurement: last OK 2026-12-25 11:08; last error 2026-12-25 18:41 could not reach www.lvbcom.org (<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>) | reader: could not reach r.jina.ai (HTTP Error 401: Unauthorized)
-  East African Development Bank procurement: last OK 2026-12-25 18:41
-  TDB Group procurement: last OK 2026-12-25 11:08; last error 2026-12-25 18:41 could not reach www.tdbgroup.org (HTTP Error 404: Not Found) | reader: could not reach r.jina.ai (HTTP Error 401: Unauthorized)
-  IUCEA procurement: last OK 2026-12-25 18:41
-  ESAMI (Arusha) procurement: last OK 2026-12-25 18:41
-  Shelter Afrique procurement: last OK 2026-12-25 18:41
-  OPEC Fund procurement: last OK 2026-12-25 11:08; last error 2026-12-25 18:41 could not reach opecfund.org (HTTP Error 503: backend read error) | reader: could not reach r.jina.ai (HTTP Error 401: Unauthorized)
-  IRC (International Rescue Committee) procurement: last OK 2026-12-25 18:41
-  Norwegian Refugee Council procurement: last OK 2026-12-25 18:41
-  Welthungerhilfe tenders: last OK 2026-12-25 18:41
-  Concern Worldwide tenders: last OK 2026-12-25 11:08; last error 2026-12-25 18:41 could not reach www.concern.net (HTTP Error 404: Not Found) | reader: could not reach r.jina.ai (HTTP Error 401: Unauthorized)
+  NeST: last OK 2026-12-25 23:53
+  World Bank (Tanzania, civil works): last OK 2026-12-25 23:53
+  TANROADS website: last OK 2026-12-25 23:53
+  CRDB Bank tenders: last OK 2026-12-25 23:53
+  DDO Tenders (newspapers, private, donors): last OK 2026-12-25 23:53
+  TPA current tenders: last OK 2026-12-25 23:53
+  TARURA tenders: last OK 2026-12-25 23:53
+  Bank of Tanzania tenders: last OK 2026-12-25 23:53
+  TEITI tenders: last OK 2026-12-25 23:53
+  TanzaniaTenders.com (newspapers, portals, private): last OK 2026-12-25 23:53
+  TRC tenders: last OK 2026-12-25 23:53
+  TCRA tenders: last OK 2026-12-25 23:53
+  Azania Bank tenders: last OK 2026-12-25 23:53
+  NBC Bank procurement: last OK 2026-12-25 23:53
+  Ministry of Water tenders: last OK 2026-12-25 23:53
+  REA tenders: last OK 2026-12-25 23:53
+  DART tenders: last OK 2026-12-25 23:53
+  TASAC tenders: last OK 2026-12-25 23:53
+  TMDA tenders: last OK 2026-12-25 23:53
+  DUWASA tenders: last OK 2026-12-25 23:53
+  MWAUWASA tenders: last OK 2026-12-25 23:53
+  Ministry of Finance tenders: last OK 2026-12-25 23:53
+  SUA tenders (zabuni): last OK 2026-12-25 23:53
+  Tanzania Posts announcements: last OK 2026-12-25 23:53
+  TRA public notices: last OK 2026-12-25 23:53
+  Ministry of Health notices: last OK 2026-12-25 23:53
+  NM-AIST tenders: last OK 2026-12-25 23:53
+  BidDetail – Tanzania tenders: last OK 2026-12-25 23:53
+  ZoomTanzania tenders: last OK 2026-12-25 23:53
+  PPRA public notices: last OK 2026-12-25 23:53
+  Exim Bank Tanzania tenders: last OK 2026-12-25 23:53
+  UK Find a Tender – Tanzania: last OK 2026-12-25 23:53
+  UK Contracts Finder – Tanzania: last OK 2026-12-25 23:53
+  TradeMark Africa procurement: last OK 2026-12-25 23:53
+  Islamic Development Bank tenders: last OK 2026-12-25 23:53
+  African Union bids: last OK 2026-12-25 23:53
+  Enabel (Belgium) procurement: last OK 2026-12-25 23:53
+  Global Fund business opportunities: last OK 2026-12-25 23:53
+  SADC procurement: last OK 2026-12-25 23:53
+  IOM procurement: last OK 2026-12-25 23:53
+  UNESCO procurement: last OK 2026-12-25 23:53
+  WFP procurement: last OK 2026-12-25 23:53
+  GlobalTenders – Tanzania: last OK 2026-12-25 23:53
+  TenderImpulse – Tanzania: last OK 2026-12-25 23:53
+  Lake Victoria Basin Commission procurement: last OK 2026-12-25 23:53
+  East African Development Bank procurement: last OK 2026-12-25 23:53
+  TDB Group procurement: last OK 2026-12-25 23:53
+  IUCEA procurement: last OK 2026-12-25 23:53
+  ESAMI (Arusha) procurement: last OK 2026-12-25 23:53
+  Shelter Afrique procurement: last OK 2026-12-25 23:53
+  OPEC Fund procurement: last OK 2026-12-25 23:53
+  IRC (International Rescue Committee) procurement: last OK 2026-12-25 23:53
+  Norwegian Refugee Council procurement: last OK 2026-12-25 23:53
+  Welthungerhilfe tenders: last OK 2026-12-25 23:53
+  Concern Worldwide tenders: last OK 2026-12-25 23:53
