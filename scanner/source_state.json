@@ -1,22 +1,22 @@
 {
 "NeST": {
-"last_try": 1798491585.5131545,
-"last_ok": "2026-12-28 23:59",
+"last_try": 1798515312.597567,
+"last_ok": "2026-12-29 06:35",
 "fails": 0,
-"last_count": 68,
+"last_count": 57,
 "baseline_done": true,
 "last_error": "2026-11-25 13:24 could not reach nest.go.tz (Remote end closed connection without response)"
 },
 "World Bank (Tanzania, civil works)": {
-"last_try": 1798491587.6471596,
-"last_ok": "2026-12-28 23:59",
+"last_try": 1798515314.2776995,
+"last_ok": "2026-12-29 06:35",
 "fails": 0,
 "last_count": 15,
 "baseline_done": true
 },
 "TANROADS website": {
-"last_try": 1798491587.9248612,
-"last_ok": "2026-12-28 23:59",
+"last_try": 1798515314.6304302,
+"last_ok": "2026-12-29 06:35",
 "fails": 0,
 "last_count": 6,
 "baseline_done": true,
@@ -33,8 +33,8 @@
 "last_error": "2026-09-26 00:17 could not reach www.tenders.zppda.go.tz (<urlopen error [Errno 11001] getaddrinfo failed>)"
 },
 "CRDB Bank tenders": {
-"last_try": 1798491603.5419235,
-"last_ok": "2026-12-28 23:59",
+"last_try": 1798515329.80848,
+"last_ok": "2026-12-29 06:35",
 "fails": 0,
 "last_count": 0,
 "baseline_done": true,
@@ -46,8 +46,8 @@
 "last_error": "2026-09-26 00:17 could not reach www.nmbbank.co.tz (HTTP Error 403: Forbidden)"
 },
 "DDO Tenders (newspapers, private, donors)": {
-"last_try": 1798491591.3009467,
-"last_ok": "2026-12-28 23:59",
+"last_try": 1798515317.5464356,
+"last_ok": "2026-12-29 06:35",
 "fails": 0,
 "last_count": 306,
 "baseline_done": true
@@ -58,18 +58,18 @@
 "last_error": "2026-09-26 01:15 no readable text on the page \u2013 it may load its list with JavaScript"
 },
 "TPA current tenders": {
-"last_try": 1798491607.8857262,
-"last_ok": "2026-12-28 23:59",
+"last_try": 1798515331.3584633,
+"last_ok": "2026-12-29 06:35",
 "fails": 0,
 "last_count": 0,
 "baseline_done": true,
 "last_error": "2026-10-12 18:58 could not reach www.ports.go.tz (<urlopen error [Errno 111] Connection refused>) | reader: could not reach r.jina.ai (HTTP Error 422: Unprocessable Entity)"
 },
 "TARURA tenders": {
-"last_try": 1798491610.3599613,
+"last_try": 1798515333.7505393,
 "fails": 0,
 "last_error": "2026-11-12 05:53 could not reach tarura.go.tz:6032 (<urlopen error [Errno 111] Connection refused>)",
-"last_ok": "2026-12-28 23:59",
+"last_ok": "2026-12-29 06:35",
 "last_count": 0,
 "baseline_done": true
 },
@@ -87,16 +87,16 @@
 "last_error": "2026-09-26 01:13 could not reach www.taa.go.tz (HTTP Error 404: Not Found)"
 },
 "Bank of Tanzania tenders": {
-"last_try": 1798491612.2266903,
-"last_ok": "2026-12-28 23:59",
+"last_try": 1798515335.641595,
+"last_ok": "2026-12-29 06:35",
 "fails": 0,
 "last_count": 0,
 "baseline_done": true,
 "last_error": "2026-09-29 15:52 could not reach www.bot.go.tz (Remote end closed connection without response)"
 },
 "TEITI tenders": {
-"last_try": 1798491614.527571,
-"last_ok": "2026-12-28 23:59",
+"last_try": 1798515338.5436037,
+"last_ok": "2026-12-29 06:35",
 "fails": 0,
 "last_count": 0,
 "baseline_done": true,
@@ -111,134 +111,134 @@
 "last_error": "2026-10-01 14:37 could not reach www.afdb.org (HTTP Error 403: Forbidden)"
 },
 "TanzaniaTenders.com (newspapers, portals, private)": {
-"last_try": 1798491592.9763339,
-"last_ok": "2026-12-28 23:59",
+"last_try": 1798515319.1899612,
+"last_ok": "2026-12-29 06:35",
 "fails": 0,
 "last_count": 50,
 "baseline_done": true,
 "last_error": "2026-12-26 09:47 TanzaniaTenders page had no tender cards \u2013 the page layout may have changed"
 },
 "TRC tenders": {
-"last_try": 1798491617.6643524,
-"last_ok": "2026-12-28 23:59",
+"last_try": 1798515341.8396473,
+"last_ok": "2026-12-29 06:35",
 "fails": 0,
 "last_count": 1,
 "baseline_done": true,
 "last_error": "2026-12-16 06:50 could not reach www.trc.co.tz (<urlopen error _ssl.c:994: The handshake operation timed out>) | reader: could not reach r.jina.ai (HTTP Error 422: Unprocessable Entity)"
 },
 "TCRA tenders": {
-"last_try": 1798491621.0203426,
-"last_ok": "2026-12-28 23:59",
+"last_try": 1798515344.8486814,
+"last_ok": "2026-12-29 06:35",
 "fails": 0,
 "last_count": 4,
 "baseline_done": true,
 "last_error": "2026-12-14 02:30 no readable text on the page \u2013 it may load its list with JavaScript"
 },
 "Azania Bank tenders": {
-"last_try": 1798491623.352319,
-"last_ok": "2026-12-28 23:59",
+"last_try": 1798515346.9926348,
+"last_ok": "2026-12-29 06:35",
 "fails": 0,
 "last_count": 6,
 "baseline_done": true
 },
 "NBC Bank procurement": {
-"last_try": 1798491625.619284,
-"last_ok": "2026-12-28 23:59",
+"last_try": 1798515349.1297429,
+"last_ok": "2026-12-29 06:35",
 "fails": 0,
 "last_count": 0,
 "baseline_done": true
 },
 "Ministry of Water tenders": {
-"last_try": 1798491627.150074,
-"last_ok": "2026-12-28 23:59",
+"last_try": 1798515350.7975388,
+"last_ok": "2026-12-29 06:35",
 "fails": 0,
 "last_count": 0,
 "baseline_done": true,
 "last_error": "2026-12-06 04:11 could not reach www.maji.go.tz (Remote end closed connection without response) | reader: could not reach r.jina.ai (HTTP Error 401: Unauthorized)"
 },
 "REA tenders": {
-"last_try": 1798491629.260532,
-"last_ok": "2026-12-28 23:59",
+"last_try": 1798515353.170609,
+"last_ok": "2026-12-29 06:35",
 "fails": 0,
 "last_count": 1,
 "baseline_done": true,
 "last_error": "2026-12-27 17:52 could not reach www.rea.go.tz (<urlopen error timed out>) | reader: could not reach r.jina.ai (HTTP Error 422: Unprocessable Entity)"
 },
 "DART tenders": {
-"last_try": 1798491630.0204647,
-"last_ok": "2026-12-28 23:59",
+"last_try": 1798515354.0751457,
+"last_ok": "2026-12-29 06:35",
 "fails": 0,
 "last_count": 1,
 "baseline_done": true,
 "last_error": "2026-12-17 01:30 could not reach www.dart.go.tz (<urlopen error [Errno 111] Connection refused>) | reader: could not reach r.jina.ai (HTTP Error 422: Unprocessable Entity)"
 },
 "TASAC tenders": {
-"last_try": 1798491632.350645,
-"last_ok": "2026-12-28 23:59",
+"last_try": 1798515356.4212837,
+"last_ok": "2026-12-29 06:35",
 "fails": 0,
 "last_count": 0,
 "baseline_done": true,
 "last_error": "2026-12-17 01:30 could not reach www.tasac.go.tz (<urlopen error [Errno 111] Connection refused>) | reader: could not reach r.jina.ai (HTTP Error 422: Unprocessable Entity)"
 },
 "TMDA tenders": {
-"last_try": 1798491634.9523087,
-"last_ok": "2026-12-28 23:59",
+"last_try": 1798515358.7008784,
+"last_ok": "2026-12-29 06:35",
 "fails": 0,
 "last_count": 0,
 "baseline_done": true,
 "last_error": "2026-12-16 06:50 could not reach www.tmda.go.tz (<urlopen error timed out>) | reader: could not reach r.jina.ai (HTTP Error 422: Unprocessable Entity)"
 },
 "DUWASA tenders": {
-"last_try": 1798491645.3462925,
-"last_ok": "2026-12-28 23:59",
+"last_try": 1798515368.9970527,
+"last_ok": "2026-12-29 06:35",
 "fails": 0,
 "last_count": 1,
 "baseline_done": true,
 "last_error": "2026-11-18 09:57 could not reach www.duwasa.go.tz (<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>) | reader: could not reach r.jina.ai (HTTP Error 422: Unprocessable Entity)"
 },
 "MWAUWASA tenders": {
-"last_try": 1798491647.6543653,
-"last_ok": "2026-12-28 23:59",
+"last_try": 1798515371.300277,
+"last_ok": "2026-12-29 06:35",
 "fails": 0,
 "last_count": 0,
 "baseline_done": true,
 "last_error": "2026-11-06 21:21 no readable text on the page \u2013 it may load its list with JavaScript"
 },
 "Ministry of Finance tenders": {
-"last_try": 1798491650.1062992,
-"last_ok": "2026-12-28 23:59",
+"last_try": 1798515373.53566,
+"last_ok": "2026-12-29 06:35",
 "fails": 0,
 "last_count": 0,
 "baseline_done": true,
 "last_error": "2026-11-18 09:57 could not reach www.mof.go.tz (<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>) | reader: could not reach r.jina.ai (HTTP Error 422: Unprocessable Entity)"
 },
 "SUA tenders (zabuni)": {
-"last_try": 1798491652.850821,
+"last_try": 1798515376.2403471,
 "last_ok": "2026-12-28 23:59",
-"fails": 0,
+"fails": 1,
 "last_count": 3,
 "baseline_done": true,
-"last_error": "2026-12-22 14:49 could not reach www.sua.ac.tz (<urlopen error [Errno -3] Temporary failure in name resolution>) | reader: could not reach r.jina.ai (HTTP Error 422: Unprocessable Entity)"
+"last_error": "2026-12-29 06:35 could not reach www.sua.ac.tz (<urlopen error [Errno -3] Temporary failure in name resolution>) | reader: could not reach r.jina.ai (HTTP Error 422: Unprocessable Entity)"
 },
 "Tanzania Posts announcements": {
-"last_try": 1798491658.8176017,
-"last_ok": "2026-12-28 23:59",
+"last_try": 1798515440.5389035,
+"last_ok": "2026-12-29 06:35",
 "fails": 0,
 "last_count": 0,
 "baseline_done": true,
 "last_error": "2026-12-28 13:26 could not reach www.posta.co.tz (HTTP Error 500: Internal Server Error) | reader: could not reach r.jina.ai (HTTP Error 401: Unauthorized)"
 },
 "TRA public notices": {
-"last_try": 1798491693.7443438,
-"last_ok": "2026-12-28 23:59",
+"last_try": 1798515475.5765393,
+"last_ok": "2026-12-29 06:35",
 "fails": 0,
 "last_count": 0,
 "baseline_done": true,
 "last_error": "2026-10-15 13:10 could not reach www.tra.go.tz (<urlopen error timed out>) | reader: could not reach r.jina.ai (HTTP Error 422: Unprocessable Entity)"
 },
 "UDSM announcements": {
-"last_try": 1798491696.719431,
-"last_ok": "2026-12-28 23:59",
+"last_try": 1798515478.15104,
+"last_ok": "2026-12-29 06:35",
 "fails": 0,
 "last_count": 0,
 "baseline_done": true,
@@ -254,150 +254,150 @@
 "paused": true
 },
 "Ministry of Health notices": {
-"last_try": 1798491700.77788,
-"last_ok": "2026-12-28 23:59",
+"last_try": 1798515480.6726763,
+"last_ok": "2026-12-29 06:35",
 "fails": 0,
 "last_count": 0,
 "baseline_done": true
 },
 "NM-AIST tenders": {
-"last_try": 1798491721.4159698,
-"last_ok": "2026-12-28 13:26",
-"fails": 1,
+"last_try": 1798515483.597376,
+"last_ok": "2026-12-29 06:35",
+"fails": 0,
 "last_count": 0,
 "baseline_done": true,
 "last_error": "2026-12-28 23:59 could not reach www.nm-aist.ac.tz (<urlopen error timed out>) | reader: could not reach r.jina.ai (HTTP Error 422: Unprocessable Entity)"
 },
 "BidDetail \u2013 Tanzania tenders": {
-"last_try": 1798491830.7408495,
-"last_ok": "2026-12-28 23:59",
+"last_try": 1798515491.1859467,
+"last_ok": "2026-12-29 06:35",
 "fails": 0,
 "last_count": 3,
 "baseline_done": true
 },
 "ZoomTanzania tenders": {
-"last_try": 1798491832.667726,
-"last_ok": "2026-12-28 23:59",
+"last_try": 1798515493.2655082,
+"last_ok": "2026-12-29 06:35",
 "fails": 0,
 "last_count": 0,
 "baseline_done": true
 },
 "PPRA public notices": {
-"last_try": 1798491833.5780745,
-"last_ok": "2026-12-28 23:59",
+"last_try": 1798515494.3861468,
+"last_ok": "2026-12-29 06:35",
 "fails": 0,
 "last_count": 1,
 "baseline_done": true
 },
 "Exim Bank Tanzania tenders": {
-"last_try": 1798491836.1901827,
-"last_ok": "2026-12-28 23:59",
+"last_try": 1798515496.80528,
+"last_ok": "2026-12-29 06:35",
 "fails": 0,
 "last_count": 0,
 "baseline_done": true
 },
 "UK Find a Tender \u2013 Tanzania": {
-"last_try": 1798491837.141845,
-"last_ok": "2026-12-28 23:59",
+"last_try": 1798515497.2451494,
+"last_ok": "2026-12-29 06:35",
 "fails": 0,
 "last_count": 0,
 "baseline_done": true,
 "last_error": "2026-11-20 21:36 could not reach www.find-tender.service.gov.uk (The read operation timed out) | reader: could not reach r.jina.ai (HTTP Error 422: Unprocessable Entity)"
 },
 "UK Contracts Finder \u2013 Tanzania": {
-"last_try": 1798491838.3628793,
-"last_ok": "2026-12-28 23:59",
+"last_try": 1798515498.5576217,
+"last_ok": "2026-12-29 06:35",
 "fails": 0,
 "last_count": 0,
 "baseline_done": true,
 "last_error": "2026-11-20 13:09 Expecting value: line 1 column 3 (char 2)"
 },
 "EU Funding & Tenders \u2013 Tanzania": {
-"last_try": 1798491839.6745193,
-"last_ok": "2026-12-28 23:59",
+"last_try": 1798515499.7025409,
+"last_ok": "2026-12-29 06:35",
 "fails": 0,
 "last_count": 0,
 "baseline_done": true,
 "last_error": "2026-12-26 16:48 HTTP Error 504: Gateway Timeout"
 },
 "TradeMark Africa procurement": {
-"last_try": 1798491840.2810526,
-"last_ok": "2026-12-28 23:59",
+"last_try": 1798515500.2716398,
+"last_ok": "2026-12-29 06:35",
 "fails": 0,
 "last_count": 1,
 "baseline_done": true
 },
 "Islamic Development Bank tenders": {
-"last_try": 1798491840.8861284,
-"last_ok": "2026-12-28 23:59",
+"last_try": 1798515500.7838738,
+"last_ok": "2026-12-29 06:35",
 "fails": 0,
 "last_count": 0,
 "baseline_done": true
 },
 "African Union bids": {
-"last_try": 1798491842.537476,
-"last_ok": "2026-12-28 23:59",
+"last_try": 1798515501.7305183,
+"last_ok": "2026-12-29 06:35",
 "fails": 0,
 "last_count": 0,
 "baseline_done": true
 },
 "Enabel (Belgium) procurement": {
-"last_try": 1798491842.9548397,
-"last_ok": "2026-12-28 23:59",
+"last_try": 1798515502.0344706,
+"last_ok": "2026-12-29 06:35",
 "fails": 0,
 "last_count": 0,
 "baseline_done": true,
 "last_error": "2026-12-15 11:23 could not reach www.enabel.be (The read operation timed out) | reader: could not reach r.jina.ai (HTTP Error 422: Unprocessable Entity)"
 },
 "Global Fund business opportunities": {
-"last_try": 1798491844.7120755,
-"last_ok": "2026-12-28 23:59",
+"last_try": 1798515503.957637,
+"last_ok": "2026-12-29 06:35",
 "fails": 0,
 "last_count": 0,
 "baseline_done": true
 },
 "SADC procurement": {
-"last_try": 1798491845.0331018,
-"last_ok": "2026-12-28 23:59",
+"last_try": 1798515504.3165603,
+"last_ok": "2026-12-29 06:35",
 "fails": 0,
 "last_count": 0,
 "baseline_done": true,
 "last_error": "2026-12-28 13:26 could not reach www.sadc.int (HTTP Error 404: Not Found) | reader: could not reach r.jina.ai (HTTP Error 401: Unauthorized)"
 },
 "IOM procurement": {
-"last_try": 1798491855.3593078,
-"last_ok": "2026-12-28 23:59",
+"last_try": 1798515514.2333188,
+"last_ok": "2026-12-29 06:35",
 "fails": 0,
 "last_count": 0,
 "baseline_done": true,
 "last_error": "2026-12-28 13:26 could not reach www.iom.int (HTTP Error 403: Forbidden) | reader: could not reach r.jina.ai (HTTP Error 401: Unauthorized)"
 },
 "UNESCO procurement": {
-"last_try": 1798491862.153928,
-"last_ok": "2026-12-28 23:59",
+"last_try": 1798515521.0442977,
+"last_ok": "2026-12-29 06:35",
 "fails": 0,
 "last_count": 0,
 "baseline_done": true,
 "last_error": "2026-12-28 13:26 could not reach www.unesco.org (Remote end closed connection without response) | reader: could not reach r.jina.ai (HTTP Error 401: Unauthorized)"
 },
 "WFP procurement": {
-"last_try": 1798491864.762431,
-"last_ok": "2026-12-28 23:59",
+"last_try": 1798515522.8978834,
+"last_ok": "2026-12-29 06:35",
 "fails": 0,
 "last_count": 0,
 "baseline_done": true
 },
 "GlobalTenders \u2013 Tanzania": {
-"last_try": 1798491865.253572,
-"last_ok": "2026-12-28 23:59",
+"last_try": 1798515523.4078598,
+"last_ok": "2026-12-29 06:35",
 "fails": 0,
 "last_count": 5,
 "baseline_done": true,
 "last_error": "2026-11-30 02:07 could not reach www.globaltenders.com (The read operation timed out) | reader: could not reach r.jina.ai (HTTP Error 422: Unprocessable Entity)"
 },
 "TenderImpulse \u2013 Tanzania": {
-"last_try": 1798491865.836527,
-"last_ok": "2026-12-28 23:59",
+"last_try": 1798515523.8094192,
+"last_ok": "2026-12-29 06:35",
 "fails": 0,
 "last_count": 1,
 "baseline_done": true,
@@ -413,76 +413,76 @@
 "paused": true
 },
 "East African Development Bank procurement": {
-"last_try": 1798491896.6636016,
-"last_ok": "2026-12-28 23:59",
+"last_try": 1798515546.4819257,
+"last_ok": "2026-12-29 06:35",
 "fails": 0,
 "last_count": 0,
 "baseline_done": true,
 "last_error": "2026-10-19 15:14 could not reach eadb.org (The read operation timed out) | reader: could not reach r.jina.ai (HTTP Error 422: Unprocessable Entity)"
 },
 "TDB Group procurement": {
-"last_try": 1798491896.9545019,
-"last_ok": "2026-12-28 23:59",
+"last_try": 1798515546.8808908,
+"last_ok": "2026-12-29 06:35",
 "fails": 0,
 "last_count": 0,
 "baseline_done": true,
 "last_error": "2026-12-28 13:26 could not reach www.tdbgroup.org (HTTP Error 404: Not Found) | reader: could not reach r.jina.ai (HTTP Error 401: Unauthorized)"
 },
 "IUCEA procurement": {
-"last_try": 1798491908.6009958,
-"last_ok": "2026-12-28 23:59",
+"last_try": 1798515557.6894574,
+"last_ok": "2026-12-29 06:35",
 "fails": 0,
 "last_count": 0,
 "baseline_done": true,
 "last_error": "2026-12-27 22:18 could not reach www.iucea.org (HTTP Error 404: Not Found) | reader: could not reach r.jina.ai (HTTP Error 422: Unprocessable Entity)"
 },
 "ESAMI (Arusha) procurement": {
-"last_try": 1798491921.8059216,
-"last_ok": "2026-12-28 23:59",
+"last_try": 1798515571.7733455,
+"last_ok": "2026-12-29 06:35",
 "fails": 0,
 "last_count": 0,
 "baseline_done": true
 },
 "Shelter Afrique procurement": {
-"last_try": 1798491924.1163185,
-"last_ok": "2026-12-28 23:59",
+"last_try": 1798515574.1087425,
+"last_ok": "2026-12-29 06:35",
 "fails": 0,
 "last_count": 0,
 "baseline_done": true,
 "last_error": "2026-10-23 10:53 could not reach www.shelterafrique.org (HTTP Error 500: Internal Server Error) | reader: page reader returned an empty page"
 },
 "OPEC Fund procurement": {
-"last_try": 1798491926.5561879,
-"last_ok": "2026-12-28 23:59",
+"last_try": 1798515577.0858696,
+"last_ok": "2026-12-29 06:35",
 "fails": 0,
 "last_count": 0,
 "baseline_done": true,
 "last_error": "2026-12-25 18:41 could not reach opecfund.org (HTTP Error 503: backend read error) | reader: could not reach r.jina.ai (HTTP Error 401: Unauthorized)"
 },
 "IRC (International Rescue Committee) procurement": {
-"last_try": 1798491928.9107568,
-"last_ok": "2026-12-28 23:59",
+"last_try": 1798515579.6624773,
+"last_ok": "2026-12-29 06:35",
 "fails": 0,
 "last_count": 0,
 "baseline_done": true
 },
 "Norwegian Refugee Council procurement": {
-"last_try": 1798491929.1761584,
-"last_ok": "2026-12-28 23:59",
+"last_try": 1798515580.004143,
+"last_ok": "2026-12-29 06:35",
 "fails": 0,
 "last_count": 0,
 "baseline_done": true
 },
 "Welthungerhilfe tenders": {
-"last_try": 1798491929.906668,
-"last_ok": "2026-12-28 23:59",
+"last_try": 1798515580.7692316,
+"last_ok": "2026-12-29 06:35",
 "fails": 0,
 "last_count": 0,
 "baseline_done": true
 },
 "Concern Worldwide tenders": {
-"last_try": 1798491930.693247,
-"last_ok": "2026-12-28 23:59",
+"last_try": 1798515581.4388814,
+"last_ok": "2026-12-29 06:35",
 "fails": 0,
 "last_count": 0,
 "baseline_done": true,
